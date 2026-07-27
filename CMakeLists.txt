@@ -8,3 +8,6 @@ target_include_directories(haql_memory INTERFACE include)
 
 add_executable(benchmark_memory tools/benchmark_memory.cpp)
 target_link_libraries(benchmark_memory PRIVATE haql_memory)
+
+add_executable(haql-memory tools/haql_memory.cpp)
+target_link_libraries(haql-memory PRIVATE haql_memory)
